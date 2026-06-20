@@ -1,0 +1,16 @@
+export const COLORS = {
+  pinkDeep: "#d4688a",
+  pinkMid: "#e8859f",
+  pinkSoft: "#f4b8cb",
+  pinkLight: "#fce4ec",
+  pinkPale: "#fff5f8",
+  rose: "#c2556f",
+  textDark: "#5a2d3e",
+  textMid: "#8b4a60",
+  textLight: "#b07088",
+  white: "#ffffff",
+  border: "#f0c4d4",
+  green: "#2d7a55",
+  greenBg: "#e8f8f0",
+  gray: "#f5f5f5",
+};
